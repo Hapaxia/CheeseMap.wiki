@@ -4,7 +4,7 @@ A very basic example that shows the very short steps required to set up a simple
 ## Code
 ```cpp
 #include <SFML/Graphics.hpp>
-#include <Cheesemap.hpp>
+#include <CheeseMap.hpp>
 
 int main()
 {
