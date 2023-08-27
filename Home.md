@@ -1,6 +1,6 @@
 ![Cheese Map logo](https://i.imgur.com/YukQl9v.png "Cheese Map logo")
 
-Welcome to the Cheese Map!
+Welcome to the Cheese Map!  
 by [Hapaxia](http://github.com/Hapaxia)
 
 ## Introduction
