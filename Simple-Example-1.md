@@ -4,7 +4,7 @@ A very basic example that shows the very short steps required to set up a simple
 ## Code
 ```cpp
 #include <SFML/Graphics.hpp>
-#include <CheeseMap.hpp>
+#include <Cheesemap.hpp>
 
 int main()
 {
@@ -29,7 +29,7 @@ int main()
 	
 	// add a grid map with random tile IDs
 	map.grids.resize(1u);
-	const sf::Vector2<std::size_t> sizeOfGridMap{ 50u, 10u };
+	const sf::Vector2<std::size_t> sizeOfGridMap{ 24u, 6u };
 	map.grids[0u].rowWidth = sizeOfGridMap.x;
 	map.grids[0u].tileSize = { 50.f, 50.f };
 	map.grids[0u].tileIds.resize(sizeOfGridMap.x * sizeOfGridMap.y);
@@ -37,14 +37,14 @@ int main()
 		tile = rand() % numberOfTilesInTexture; // trivially random, just for an example
 
 	// basic window loop
-	sf::RenderWindow window(sf::VideoMode(960u, 540u), "Cheese Map - simple example 1");
+	sf::RenderWindow window(sf::VideoMode({ 960u, 540u }), "Cheese Map - simple example 1");
 	sf::View mapView(window.getDefaultView());
 	sf::Clock clock;
 	while (window.isOpen())
 	{
-		sf::Event event; while (window.pollEvent(event)) { if (event.type == sf::Event::Closed) window.close(); }
+		while (const auto event{ window.pollEvent() }) if (event->is<sf::Event::Closed>()) window.close();
 		const float time{ clock.getElapsedTime().asSeconds() };
-		mapView.setCenter({ 500.f + std::cos(time * 2.f) * 200.f, 0.f + std::sin(time * 2.f) * 30.f }); // move the view around based on the time
+		mapView.setCenter({ std::round(500.f + std::cos(time * 2.f) * 200.f), std::round(0.f + std::sin(time * 2.f) * 30.f) }); // move the view around based on the time
 		map.update(mapView);
 		window.clear();
 		window.setView(mapView);
