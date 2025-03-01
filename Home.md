@@ -25,8 +25,8 @@ A couple of test videos created during development (click the images to view the
 
 ## Note
 Cheese Map is published under the zlib [licence][Licence].  
-Cheese Map requires C++11 or later and [SFML] version 2.  
-> It's designed for the current and latest release (2.6) and has not yet been tested with SFML 3.
+Cheese Map requires [C++] and [SFML] version 3 or later.  
+> It's designed for the current and latest release (3.0).
 
 
 
