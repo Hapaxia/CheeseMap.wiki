@@ -106,16 +106,16 @@ If you run the program so far, you will see only the empty black window. An empt
 ### Public Members
 The Map has 4 public members:  
 > Each member is a std::vector of different types.
-- **grids**
+- **grids**  
   this contains a vector of Grid type.  
   Grid is used for rigid grid-style tile maps.
-- **layers**
+- **layers**  
   this contains a vector of Layer type.  
   Layer is used for a layer of flexible 'free' tiles.
-- **textureAtlas**
+- **textureAtlas**  
   this contains a vector of sf::FloatRect type.  
   A texture atlas is collection of rectangle definitions that specify which rectangular part of a texture should be used. All tiles will require an entry here as this is what will be referenced from the individual maps.
-- **tileTemplates**
+- **tileTemplates**  
   this contains a vector of TileTemplate type.  
   TileTemplate is used for setting up a tile and then you can refer to it later and repeat it without having to set it up for each tile that uses it.
 
