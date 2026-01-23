@@ -8,6 +8,10 @@ Cheese Map is a drawable layered tile map for [SFML], designed to simplify drawi
 
 It's also fully header-only so no library compilation needed; simply just include it.
 
+For guided usage help, follow the [[Tutorials|Tutorials]].
+
+---
+
 A couple of test videos created during development (click the images to view the video on YouTube):
 
 [![Cheese Map - early test demo](https://img.youtube.com/vi/de0OGuVQkGk/0.jpg)](https://www.youtube.com/watch?v=de0OGuVQkGk)
