@@ -3,7 +3,6 @@
 ## Basics
 
 - [Introduction](#introduction)
-<nobr>| |</nobr> [Introduction](#introduction)
 <nobr>| |</nobr> [<nobr>Starting Point</nobr>](#starting-point)
 <nobr>| |</nobr> [<nobr>First Steps</nobr>](#first-steps)
 <nobr>| |</nobr> [<nobr>Second Layer</nobr>](#second-layer)
